@@ -48,11 +48,7 @@ variables**, so set `ASSISTANT_API_KEY` (and optionally `ASSISTANT_ENDPOINT`)
 in your host's environment. Without it the external model is skipped and the
 built-in engine is used.
 
-**Security note:** a previous version of this repo contained a live OpenRouter
-API key in git history (`.env`). The history has since been scrubbed with
-`git filter-repo`, but the key must still be revoked at
-https://openrouter.ai/settings/keys and replaced with a new one in `.env`.
-`.env` is gitignored and untracked.
+**Security:** API keys are read from runtime environment variables only and are never committed; `.env` is gitignored.
 
 ## Mobile (Android APK via Capacitor)
 
